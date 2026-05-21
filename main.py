@@ -94,19 +94,25 @@ st.markdown("""
     </style>
     """, unsafe_allow_html=True)
 
-# --- DICCIONARIOS DE TRADUCCIÓN PARA OR-TOOLS ---
+# --- DICCIONARIOS DE TRADUCCIÓN PARA OR-TOOLS (AMPLIADOS) ---
+# --- DICCIONARIOS DE TRADUCCIÓN PARA OR-TOOLS (NOMBRES ACADÉMICOS) ---
 dict_heur = {
+    "Automático (Motor OR-Tools)": "AUTOMATIC",
+    "Vecino Más Cercano (Arco Secuencial)": "PATH_CHEAPEST_ARC",
+    "Algoritmo de Ahorros (Clarke & Wright)": "SAVINGS",
+    "Arco Global Más Barato (Visión Panorámica)": "GLOBAL_CHEAPEST_ARC",
     "Inserción Paralela Más Barata": "PARALLEL_CHEAPEST_INSERTION",
-    "Ahorros (Savings)": "SAVINGS",
-    "Arco Más Barato": "PATH_CHEAPEST_ARC",
-    "Christofides": "CHRISTOFIDES"
+    "Inserción Local Más Barata": "LOCAL_CHEAPEST_INSERTION",
+    "Algoritmo de Christofides": "CHRISTOFIDES"
 }
 
 dict_meta = {
-    "Búsqueda Local Guiada": "GUIDED_LOCAL_SEARCH",
-    "Recocido Simulado": "SIMULATED_ANNEALING",
-    "Búsqueda Tabú": "TABU_SEARCH",
-    "Descenso Codicioso": "GREEDY_DESCENT"
+    "Automático (Motor OR-Tools)": "AUTOMATIC",
+    "Búsqueda Local Guiada (GLS - Óptimo Global)": "GUIDED_LOCAL_SEARCH",
+    "Búsqueda Tabú (Tabu Search)": "TABU_SEARCH",
+    "Búsqueda Tabú por Función Objetivo": "OBJECTIVE_TABU_SEARCH",
+    "Recocido Simulado (Simulated Annealing)": "SIMULATED_ANNEALING",
+    "Descenso Codicioso (Greedy - Óptimo Local)": "GREEDY_DESCENT"
 }
 
 # 2. BARRA LATERAL: PARAMETRIZACIÓN
@@ -117,7 +123,8 @@ modelo_seleccionado = st.sidebar.selectbox("Modelo Logístico:", [
     "TSP (Agente Viajero)", "M-TSP (Múltiples Agentes)", "OVRP (Ruteo sin Retorno)",
     "CVRP (Capacidad Limitada)", "DCVRP (Capacidad y Distancia)", "VRPHF (Flota Heterogénea)",
     "TDVRP (Condiciones de Tráfico)", "2E-VRP (Dos Niveles)", "MDVRP (Múltiples Depósitos)",
-    "LRP (Localización-Ruteo)", "VRPTW (Ventanas de Tiempo)"
+    "LRP (Localización-Ruteo)", "VRPTW (Ventanas de Tiempo)", "CVRPTW (Capacidad + Ventanas)",
+    "VRPPD (Recogida y Entrega)", "SDVRP (Entregas Divididas)"
 ])
 
 st.sidebar.divider()
